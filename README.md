@@ -75,3 +75,8 @@ This birthday animation was created as a special gift for Jaime Delgado, featuri
 ---
 
 **Happy Birthday, Jaime! May your day be as spectacular as this animation! 🎉🎂🎈**
+
+## Project structure
+- `index.html` — the live page (self-contained; loads Three.js from CDN and `song1-3.mp3`).
+- `archive/` — earlier experimental variants kept for reference; not deployed paths used by the main page.
+- `.github/workflows/deploy.yml` — GitHub Pages deploy on push to `main`.
